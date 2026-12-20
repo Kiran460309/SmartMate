@@ -9,7 +9,7 @@ For the full project specification, architecture, API reference, test cases, and
 1. **Install dependencies**
 
    ```bash
-   npm run install:all
+   npm run install:all 
    ```
 
 2. **Configure environment variables**
