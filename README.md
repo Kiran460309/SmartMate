@@ -4,7 +4,7 @@ SmartMate is a beginner-friendly web application built with React, TypeScript, T
 
 For the full project specification, architecture, API reference, test cases, and report template, see [docs/PROJECT_DOCUMENTATION.md](./docs/PROJECT_DOCUMENTATION.md).
 
-## Quick Start
+## Quick Start 
 
 1. **Install dependencies**
 
